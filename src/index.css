@@ -1,13 +1,58 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.login-page{
+  background: transparent;
+  border-radius: 30px;
+  max-width: 60vh;
+  border: 2px solid black;
+}
+body{
+  background-image: url(images/image3.jpg);
+  background-size: cover;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.heading{
+  text-align: center;
+}
+.inputs{
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  padding: 10px; 
+  height: 30px;
+  padding-left: 40px;
+  background: transparent;
+  border: none;
+  outline: 0px;
+
+}
+input{
+  height: 40px;
+
+}
+.inputs::placeholder{
+  color: transparent;
+}
+.froget-passsword{
+  margin-left: 36vh;
+  text-decoration: none;
+}
+.button1{
+  padding-top: 10px;
+  padding-left: 40px;
+}
+button{
+  width: 300px;
+  height: 50px;
+  padding-right: 20px;
+  box-shadow: 100px;
+}
+.new{
+  text-align: center;
+  text-decoration: none;
+}
+a{
+  color: white;
+}
+.login{
+  margin:150px 50px 50px 430px;
+
 }
